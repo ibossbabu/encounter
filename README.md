@@ -8,11 +8,15 @@
 The curiosity began when I first played Octopath Traveler 2, wondering why I encountered monsters so often. So I looked up online and found that the chance of encountering a monster at night is greater than during the day. And sprinting may also increase the chance, possibly through a hidden meter in the game. 
 $\quad$ So I decided to create a sensitivity analysis of the encounter rate under day/night scaling, by using $\{\text{Green, Yellow, Red}\}$ as danger level, and $\text{a day/night multiplier } \alpha$.
 
-$\quad$ Define: $p_i$ as chance of encountering monsters in daytime $$ P(\text{encounter} \mid \text{in color } i)$$
+$\quad$ Define: $p_i$ as chance of encountering monsters in daytime 
+
+$$ P(\text{encounter} \mid \text{in color } i)$$
+
 Where $p_i$ takes one value per state
-$p_G \leftarrow \text{Smallest chance to encounter monsters}$
-$p_Y \leftarrow \text{Medium chance to encounter monsters}$
-$p_R \leftarrow \text{Greatest chance to encounter monsters}$
+
+- $p_G \leftarrow \text{Smallest chance to encounter monsters}$
+- $p_Y \leftarrow \text{Medium chance to encounter monsters}$
+- $p_R \leftarrow \text{Greatest chance to encounter monsters}$
 
 So I assume the game rule is $p_G < p_Y < p_R$, where each $p_i$ satisfies $0 < p_i \le 1$.
 

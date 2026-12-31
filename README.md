@@ -206,8 +206,8 @@ $$P(i) = P(i \cap E_g) + P(i \cap  \text{not} E_g)$$
 
 $$x_{g,i} = y_{g,i} + z_{g,i}$$
 
-- $z_{g,i} = P(i \cap \text{not } E_g)$: in color $i$ with **no** encounter in the $g$ steps. Only $C$ allows this, so $z_g = x_0 C^g$.
-- $y_{g,i} = P(i \cap E_g)$: the rest—probability of being in color $i$ with **at least one** battle by step $g$, we can not do $y_g = x_0B^g$ directly. Because $B$ only tracks encounter probabilities without telling you whether a battle already happened or not.
+- $z_{g,i} = P(i \cap \text{not } E_g)$:the probability of being in color $i$ with **no** encounter in the $g$ steps. Only $C$ allows this, so $z_g = x_0 C^g$.
+- $y_{g,i} = P(i \cap E_g)$: the probability of being in color $i$ with **at least one** battle by step $g$, we can not do $y_g = x_0B^g$ directly. Because $B$ only tracks paths with a battle on every step, not at least one.
 
 so to find the chances of encounter at least 1 battle is
 
@@ -296,9 +296,15 @@ $$
 now let's use the previous example
 
 $\text{Define:}$
-$$ x_0 = \begin{bmatrix} 1 & 0 & 0 \end{bmatrix} $$
+
+$
+x_0 = \begin{bmatrix} 1 & 0 & 0 \end{bmatrix}
+$
+
 $v = \text{2 tiles per second}$
+
 $\text{Let}$  $m_i$ ${=}$ $( 0.01, 0.04, 0.1)$
+
 $\text{Let}$  $c_i$ ${=}$ $( 0.02, 0.03, 0.05)$
 
 ### 1. Walk one step, then run one step

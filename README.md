@@ -357,7 +357,7 @@ $0.077815+0.009801+0.912384=1$
 
 ---
 
-**Find the probability of an encounter on step 3 (if you keep running)** *(after walk 1 step $x_1$ run 1 step $x'_2$)*:
+**Find the probability of an encounter on step 3 (if you keep running)** *(after walk 1 step $x_{1}$ run 1 step $x'_{2}$)*:
 
 $P(E) = \sum_i m_{run,i}x'_{2,i}$
 
@@ -448,7 +448,7 @@ $$
 
 ---
 
-**Find the probability of an encounter on step 3** *(after walk 1 step $x_1$ and stop for 1 second $x''_2$)*:
+**Find the probability of an encounter on step 3** *(after walk 1 step $x_{1}$ and stop for 1 second $x''_{1}$)*:
 
 We can either use **Law of Total Probability** or the **Expected Value formula** to find $P(E)$ after walking  one step and then stop for 1 second
 

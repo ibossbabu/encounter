@@ -86,7 +86,13 @@ $$\text{Initial state} x_0 = \begin{bmatrix} 1 & 0 & 0 \end{bmatrix} $$
 $\text{Let}$  $m_i$ ${=}$ $( 0.01, 0.04, 0.1)$
 so
 
-$$A = \begin{bmatrix} 0.01 & 0.99 & 0 \\ 0.04 & 0 & 0.96 \\ 0.1 & 0 & 0.90 \end{bmatrix}$$
+$$
+A = \begin{bmatrix}
+0.01 & 0.99 & 0 \\
+0.04 & 0 & 0.96 \\
+0.1 & 0 & 0.90
+\end{bmatrix}
+$$
 
 according to **Markov chain state transition equation**
 
@@ -96,8 +102,14 @@ $\text{After 1 step: }$<span id="x1">$x_1$</span>
 
 $$x_1 = x_0 \cdot A$$
 
-$$x_1 = \begin{bmatrix} 1 & 0 & 0 \end{bmatrix} \cdot
-\begin{bmatrix} 0.01 & 0.99 & 0 \\ 0.04 & 0 & 0.96 \\ 0.1 & 0 & 0.90 \end{bmatrix} =\begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}$$
+$$
+x_1 = \begin{bmatrix} 1 & 0 & 0 \end{bmatrix} \cdot
+\begin{bmatrix}
+0.01 & 0.99 & 0\\
+0.04 & 0 & 0.96\\
+0.1 & 0 & 0.90 
+\end{bmatrix} =\begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}
+$$
 
 $\text{After 2 steps:}$ $x_2$
 

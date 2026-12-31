@@ -50,7 +50,7 @@ flowchart LR
 **Example:**
 
 - **During the day** ($\alpha = 1$): $p_G = 0.01$, so $m_G = 0.01$. The probability of a battle on green is $0.1$, while no battle on green $(1-m_G)$ is $1 - 0.01 = 0.99$.
-- **During the night:** $p_R = 0.1$, so $\tfrac{1}{p_R} = 10$ and $\alpha \in [1, \min(2.5, 2)] = [1, 2.5]$. At the maximum, $\alpha = 2.5$, we get $m_R = \alpha \cdot p_R = 2.5 \times 0.1 = 0.25$. The probability of a battle on red is $0.25$, while no battle on red $(1-m_R)$ is $1 - 0.25 = 0.75$.
+- **During the night:** $p_R = 0.1$, so $\tfrac{1}{p_R} = 10$ and $\alpha \in [1, \min(2.5, 10)] = [1, 2.5]$. At the maximum, $\alpha = 2.5$, we get $m_R = \alpha \cdot p_R = 2.5 \times 0.1 = 0.25$. The probability of a battle on red is $0.25$, while no battle on red $(1-m_R)$ is $1 - 0.25 = 0.75$.
 
 The table will look like
 

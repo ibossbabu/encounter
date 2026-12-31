@@ -6,7 +6,7 @@
 ## 1. Introduction
 
 The curiosity began when I first played Octopath Traveler 2, wondering why I encountered monsters so often. So I looked up online and found that the chance of encountering a monster at night is greater than during the day. And sprinting may also increase the chance, possibly through a hidden meter in the game. 
-$\quad$ So I decided to create a sensitivity analysis of the encounter rate under day/night scaling, by using $\{\text{Green, Yellow, Red}\}$ as danger level, and $\text{a day/night multiplier } \alpha$.
+So I decided to create a sensitivity analysis of the encounter rate under day/night scaling, by using $\{\text{Green, Yellow, Red}\}$ as danger level, and $\text{a day/night multiplier } \alpha$.
 
 $\quad$ Define: $p_i$ as chance of encountering monsters in daytime 
 
@@ -49,8 +49,8 @@ flowchart LR
 
 **Example:**
 
-- **During the day** ($\alpha = 1$): $p_G = 0.2$, so $m_G = 0.2$. The probability of a battle is $0.2$, while no battle $(1-m_G)$ is $1 - 0.2 = 0.8$.
-- **During the night:** $p_R = 0.5$, so $\tfrac{1}{p_R} = 2$ and $\alpha \in [1, \min(2.5, 2)] = [1, 2]$. At the maximum, $\alpha = 2$, we get $m_R = \alpha\,p_R = 2 \times 0.5 = 1$. The probability of a battle is $1$, while no battle $(1-m_R)$ is $1 - 1 = 0$.
+- **During the day** ($\alpha = 1$): $p_G = 0.01$, so $m_G = 0.01$. The probability of a battle on green is $0.1$, while no battle on green $(1-m_G)$ is $1 - 0.01 = 0.99$.
+- **During the night:** $p_R = 0.1$, so $\tfrac{1}{p_R} = 10$ and $\alpha \in [1, \min(2.5, 2)] = [1, 2.5]$. At the maximum, $\alpha = 2.5$, we get $m_R = \alpha \cdot p_R = 2.5 \times 0.1 = 0.25$. The probability of a battle on red is $0.25$, while no battle on red $(1-m_R)$ is $1 - 0.25 = 0.75$.
 
 The table will look like
 

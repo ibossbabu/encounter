@@ -563,8 +563,10 @@ $$
 $$
 
 Make $\pi_R$ in terms of $\pi_G$
+
 - $\pi_R = 0.96\,\pi_Y + 0.90\,\pi_R \;\Rightarrow\; 0.1\,\pi_R = 0.96\,\pi_Y \;\Rightarrow\; \pi_R = 9.6\,\pi_Y$
 - $\pi_R = 9.504\,\pi_G$
+
 Now we have
 
 $$\pi_G(1 + 0.99 + 9.504) = 1 \;\Rightarrow\; \pi_G \approx 0.0870$$
@@ -613,6 +615,7 @@ E(M)_{N,tile} = N_{tiles} \cdot \frac{P(E)}{v}
 $$
 
 $E(M_{walk})_{100,tile} = 100 \times 8.70\% = 8.70 \text{ battles in 100 tiles}$
+
 $E(M_{walk})_{100,tick} = 100 \times 8.70\% = 8.70 \text{ battles in 100 seconds}$
 
 **Now let's calculate stationary distribution when $v = 2$**
@@ -626,7 +629,7 @@ $$
 \end{bmatrix}
 $$
 
-$\pi A = \begin{bmatrix} 0.0199\pi_G +0.0784\pi_Y+0.19\pi_R & 0.9801\pi_G & 0.9216\pi_Y +0.81\pi_R \end{bmatrix}$
+$$\pi A = \begin{bmatrix} 0.0199\pi_G +0.0784\pi_Y+0.19\pi_R & 0.9801\pi_G & 0.9216\pi_Y +0.81\pi_R \end{bmatrix}$$
 
 |       | Green  | Yellow | Red    |
 |:-----:|:------:|:------:|:------:|
@@ -649,7 +652,8 @@ $$E(M_{run})_{tile} \approx \frac{14.85}{2}\% \approx 7.43\%$$
 | $E(M_{walk})$ | $8.70\%$  | $8.70\%$ |
 | $E(M_{run})$  | $14.85\%$ | $7.43\%$ |
 
-**How come $E(M_{run})_{tile} < E(M_{walk})_{tile}$ ??**
+**How come $`E(M_{\text{run}})_{\text{tile}} < E(M_{\text{walk}})_{\text{tile}}`$ ??**
+
 
 ### Limitation
 

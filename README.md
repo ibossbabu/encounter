@@ -417,29 +417,48 @@ so $P(E_g) = 1 - (0 + 0 + 0.912384) =$ 8.7616%
 
 ### 2. Walk one step, then stop for 1 second
 
-Here $x''_2 = x_0 A_{walk} A_{idle}$ We start from
+Here $x^{\prime\prime}_{2} = x_{0} A_{\text{walk}} A_{\text{idle}}$ We start from
+
 
 $$x_1 =\begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}$$
 
 at $v = 0, t = 1$
 
 $$
-A = \begin{bmatrix} m_G(1-c_G)^t & 1 - (m_G(1-c_G)^t) & 0 \\ m_Y(1-c_Y)^t & 0 & 1 -(m_Y(1-c_Y)^t) \\ m_R(1-c_R)^t & 0 & 1-(m_R(1-c_R)^t) \end{bmatrix}
+A = \begin{bmatrix}
+m_G(1-c_G)^t & 1 - (m_G(1-c_G)^t) & 0 \\
+m_Y(1-c_Y)^t & 0 & 1 -(m_Y(1-c_Y)^t) \\
+m_R(1-c_R)^t & 0 & 1-(m_R(1-c_R)^t)
+\end{bmatrix}
 $$
 
 $$
-A = \begin{bmatrix} 0.01(1-0.02)^1 & 1 - (0.01(1-0.02)^1) & 0 \\ 0.04(1-0.03)^1 & 0 & 1 -(0.04(1-0.03)^1) \\ 0.1(1-0.05)^1 & 0 & 1-(0.1(1-0.05)^1) \end{bmatrix}
+A = \begin{bmatrix}
+0.01(1-0.02)^1 & 1 - (0.01(1-0.02)^1) & 0 \\
+0.04(1-0.03)^1 & 0 & 1 -(0.04(1-0.03)^1) \\
+0.1(1-0.05)^1 & 0 & 1-(0.1(1-0.05)^1)
+\end{bmatrix}
 $$
 
 now $A$ is 
 
-$$A = \begin{bmatrix} 0.0098 & 0.9902 & 0 \\ 0.0388 & 0 & 0.9612 \\ 0.095 & 0 & 0.905 \end{bmatrix}$$
+$$
+A = \begin{bmatrix}
+0.0098 & 0.9902 & 0 \\
+0.0388 & 0 & 0.9612 \\
+0.095 & 0 & 0.905
+\end{bmatrix}
+$$
 
 Next step multiply
 
 $$
 x_1 \times A = \begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}\times 
-\begin{bmatrix} 0.0098 & 0.9902 & 0 \\ 0.0388 & 0 & 0.9612 \\ 0.095 & 0 & 0.905 \end{bmatrix}
+\begin{bmatrix}
+0.0098 & 0.9902 & 0 \\
+0.0388 & 0 & 0.9612 \\
+0.095 & 0 & 0.905
+\end{bmatrix}
 $$
 
 $$

@@ -143,7 +143,7 @@ $$P(E) = P(\text{Red} \cap E) + P(\text{Yellow} \cap E) + P(\text{Green} \cap E)
 
 Each term is the chance of being in that color and having an encounter. 
 For example,
-$$\text{Red is } P(\text{Red} \cap E) \text{ using } x_2=[0.0397, 0.0099, 0.9504]$$
+$$\text{Red is } P(\text{Red} \cap E) \text{ using } x_2 = \begin{bmatrix} 0.0397 & 0.0099 & 0.9504 \end{bmatrix}$$
 
 $$P(Red \cap E) = P(E \mid Red) \times P(Red)$$
 

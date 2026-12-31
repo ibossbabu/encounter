@@ -113,8 +113,14 @@ $$
 
 $\text{After 2 steps:}$ $x_2$
 
-$$x_2 = \begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix} \cdot
-\begin{bmatrix} 0.01 & 0.99 & 0 \\ 0.04 & 0 & 0.96 \\ 0.1 & 0 & 0.90 \end{bmatrix} =\begin{bmatrix} 0.0397 & 0.0099 & 0.9504 \end{bmatrix}$$
+$$
+x_2 = \begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix} \cdot
+\begin{bmatrix}
+0.01 & 0.99 & 0 \\
+0.04 & 0 & 0.96 \\
+0.1 & 0 & 0.90 
+\end{bmatrix} =\begin{bmatrix} 0.0397 & 0.0099 & 0.9504 \end{bmatrix}
+$$
 
 $\text{After 2 steps}$, the chances of you being in $\{G, Y, R\}$ are
 

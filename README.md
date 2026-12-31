@@ -417,7 +417,7 @@ so $P(E_g) = 1 - (0 + 0 + 0.912384) =$ 8.7616%
 
 ### 2. Walk one step, then stop for 1 second
 
-Here $x^{\prime\prime}_{2} = x_{0} A_{\text{walk}} A_{\text{idle}}$ We start from
+Here $`x''_{2} = x_{0} A_{\text{walk}} A_{\text{idle}}`$ We start from
 
 
 $$x_1 =\begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}$$

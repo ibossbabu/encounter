@@ -419,7 +419,6 @@ so $P(E_g) = 1 - (0 + 0 + 0.912384) =$ 8.7616%
 
 Here $`x''_{2} = x_{0} A_{\text{walk}} A_{\text{idle}}`$ We start from
 
-
 $$x_1 =\begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}$$
 
 at $v = 0, t = 1$
@@ -542,19 +541,30 @@ $$\pi A = \pi \text{ and } \pi_{G} + \pi_{Y} + \pi_{R} = 1$$
 
 In daytime, let $m = (0.01, 0.04, 0.1)$.
 
-$$\begin{bmatrix} \pi_G & \pi_Y & \pi_R \end{bmatrix}
-\begin{bmatrix} 0.01 & 0.99 & 0 \\ 0.04 & 0 & 0.96 \\ 0.1 & 0 & 0.90 \end{bmatrix}$$
+$$
+\begin{bmatrix} \pi_G & \pi_Y & \pi_R \end{bmatrix}
+\begin{bmatrix}
+0.01 & 0.99 & 0 \\
+0.04 & 0 & 0.96 \\
+0.1 & 0 & 0.90
+\end{bmatrix}
+$$
 
 $$\pi A= \begin{bmatrix} 0.01\pi_G + 0.04\pi_Y + 0.1\pi_R & 0.99\pi_G & 0.96\pi_Y + 0.90\pi_R \end{bmatrix}$$
+
 Now we can lay them out
-$$\begin{aligned}
+
+$$
+\begin{aligned}
 \pi_G &= 0.01\pi_G + 0.04\pi_Y + 0.1\pi_R \\
 \pi_Y &= 0.99\pi_G \\
 \pi_R &= 0.96\pi_Y + 0.90\pi_R \\
-\end{aligned}$$
+\end{aligned}
+$$
+
 Make $\pi_R$ in terms of $\pi_G$
-$\pi_R = 0.96\,\pi_Y + 0.90\,\pi_R \;\Rightarrow\; 0.1\,\pi_R = 0.96\,\pi_Y \;\Rightarrow\; \pi_R = 9.6\,\pi_Y$
-$\pi_R = 9.504\,\pi_G$
+- $\pi_R = 0.96\,\pi_Y + 0.90\,\pi_R \;\Rightarrow\; 0.1\,\pi_R = 0.96\,\pi_Y \;\Rightarrow\; \pi_R = 9.6\,\pi_Y$
+- $\pi_R = 9.504\,\pi_G$
 Now we have
 
 $$\pi_G(1 + 0.99 + 9.504) = 1 \;\Rightarrow\; \pi_G \approx 0.0870$$

@@ -297,9 +297,7 @@ now let's use the previous example
 
 $\text{Define:}$
 
-$
-x_0 = \begin{bmatrix} 1 & 0 & 0 \end{bmatrix}
-$
+$$x_0 = \begin{bmatrix} 1 & 0 & 0 \end{bmatrix}$$
 
 $v = \text{2 tiles per second}$
 
@@ -319,17 +317,39 @@ now you begin to run. ${A}$ changes the value from $m_{i}$ to $m_{run,i}$
 
 $$x'_2 = x_1 \cdot A_{run}$$
 
-$$x'_2 = \begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}
-\times \begin{bmatrix} m_{run,G} & 1-m_{run,G} & 0 \\ m_{run,Y} & 0 & 1-m_{run,Y} \\ m_{run,R} & 0 & 1-m_{run,R} \end{bmatrix}$$
+$$
+x'_2 = \begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}\times
+\begin{bmatrix}
+m_{run,G} & 1-m_{run,G} & 0 \\
+m_{run,Y} & 0 & 1-m_{run,Y} \\
+m_{run,R} & 0 & 1-m_{run,R}
+\end{bmatrix}
+$$
 
-$$x'_2= \begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}
-\times \begin{bmatrix} 1-(1-m_G)^2 & (1-m_G)^2 & 0 \\ 1-(1-m_Y)^2 & 0 & (1-m_Y)^2 \\ 1-(1-m_R)^2 & 0 & (1-m_R)^2\end{bmatrix}$$
+$$
+x'_2= \begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}\times
+\begin{bmatrix}
+1-(1-m_G)^2 & (1-m_G)^2 & 0 \\
+1-(1-m_Y)^2 & 0 & (1-m_Y)^2 \\
+1-(1-m_R)^2 & 0 & (1-m_R)^2
+\end{bmatrix}
+$$
 
-$$x'_2 = \begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}
-\times \begin{bmatrix} 1-(0.99)^2 & 0.99^2 & 0 \\ 1-(0.96)^2 & 0 & 0.96^2 \\ 1-(0.90)^2 & 0 & 0.90^2\end{bmatrix}$$
+$$
+x'_2 = \begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}\times
+\begin{bmatrix} 1-(0.99)^2 & 0.99^2 & 0 \\
+1-(0.96)^2 & 0 & 0.96^2 \\
+1-(0.90)^2 & 0 & 0.90^2
+\end{bmatrix}
+$$
 
-$$x'_2 = \begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}
-\times \begin{bmatrix} 0.0199 & 0.9801 & 0 \\ 0.0784 & 0 & 0.9216 \\ 0.19& 0 & 0.81\end{bmatrix}$$
+$$x'_2 = \begin{bmatrix} 0.01 & 0.99 & 0 \end{bmatrix}\times
+\begin{bmatrix}
+0.0199 & 0.9801 & 0 \\
+0.0784 & 0 & 0.9216 \\
+0.19& 0 & 0.81
+\end{bmatrix}
+$$
 
 $$x'_2=\begin{bmatrix}0.077815 & 0.009801 & 0.912384\end{bmatrix}$$
 

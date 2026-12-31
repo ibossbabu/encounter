@@ -243,7 +243,7 @@ $$
 
 $$P(E_g) =1 - \sum_i z_{g,i} =1-(0+0+0.9504)$$
 
-So the probability of at least one encounter $P(\text{at least one encounter during first 2 steps}) = 4.96\%$
+So the probability of at least one encounter $P(\text{at least one encounter during first 2 steps})$ = 4.96%
 
 ---
 
@@ -365,7 +365,7 @@ $P(E) = \sum_i m_{run,i}x'_{2,i}$
 - $m_{run,Y} \times x'_{2,Y} = 0.0784 \cdot 0.009801 = 0.0007683984$
 - $m_{run,R} \times x'_{2,R} = 0.19 \cdot 0.912384 = 0.17335296$
 
-$P(E)=0.0015485185+0.0007683984+0.17335296 \approx 17.567\%$
+$P(E)=0.0015485185+0.0007683984+0.17335296 \approx$ 17.567%
 
 **Find the probability of at least one encounter during the first two steps** *(walk once, then run once)*:
 
@@ -411,7 +411,7 @@ z_2=
 \end{bmatrix}
 $$
 
-so $P(E_g) = 1 - (0 + 0 + 0.912384) = 8.7616\%$
+so $P(E_g) = 1 - (0 + 0 + 0.912384) =$ 8.7616%
 
 ---
 
@@ -464,7 +464,7 @@ $$P(E) = x''_{2,G} \cdot m_{\text{idle},G} + x''_{2,Y} \cdot m_{\text{idle},Y} +
 
 at $v=0$ and Using the $t = 1$ drop rate:
 
-$$P(E) \approx \mathbf{9.116\%}$$
+$$P(E) \approx$$ 9.116%
 
 **Find the probability of at least one encounter during the first two steps** *(walk once, then idle once)*:
 
@@ -491,7 +491,7 @@ $$
 
 $$z_2 = \begin{bmatrix} 0 & 0 & 0.951588 \end{bmatrix}$$
 
-so $P(E_2) = 1 - (0 + 0 + 0.951588) \approx 4.8412\%$
+so $P(E_2) = 1 - (0 + 0 + 0.951588) \approx$ 4.8412%
 
 ### Comparison
 

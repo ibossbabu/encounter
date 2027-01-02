@@ -18,7 +18,7 @@ Where $p_i$ takes one value per state
 - $p_Y \leftarrow \text{Medium chance to encounter monsters}$
 - $p_R \leftarrow \text{Greatest chance to encounter monsters}$
 
-So I assume the game rule is $p_G < p_Y < p_R$, where each $p_i$ satisfies $0 < p_i \le 1$.
+So I assume the game rule is $`p_G < p_Y < p_R`$, where each $p_i$ satisfies $0 < p_i \le 1$.
 
 ### Day/Night Dynamic
 
@@ -564,19 +564,20 @@ $$
 
 Make $\pi_R$ in terms of $\pi_G$
 
-- $\pi_R = 0.96\,\pi_Y + 0.90\,\pi_R \;\Rightarrow\; 0.1\,\pi_R = 0.96\,\pi_Y \;\Rightarrow\; \pi_R = 9.6\,\pi_Y$
-- $\pi_R = 9.504\,\pi_G$
+- $\pi_R = 0.96\pi_Y + 0.90\pi_R \Rightarrow\ 0.1\pi_R = 0.96\pi_Y \Rightarrow\ \pi_R = 9.6\pi_Y$
+- $\pi_R = 9.504\pi_G$
 
-Now we have
+then 
 
 $$\pi_G(1 + 0.99 + 9.504) = 1 \;\Rightarrow\; \pi_G \approx 0.0870$$
 
-so at night with $\alpha = 2.5$ we get $m = (0.025,\ 0.1,\ 0.25)$.
+Now we have
 
-|                        | Green  | Yellow | Red    | Battle rate $E(M)$ |
-|:---------------------- |:------ |:------ |:------ |:------------------ |
-| Day ($\alpha = 1$)     | 0.0870 | 0.0861 | 0.8269 | 8.70%              |
-| Night ($\alpha = 2.5$) | 0.1823 | 0.1778 | 0.6400 | 18.23%             |
+$$ \pi = 
+\begin{bmatrix}
+0.0870 & 0.0861 & 0.8269 \\
+\end{bmatrix}
+$$
 
 **Find long-run expected encounters while walking**
 
@@ -590,7 +591,21 @@ $$E(M)=0.0870(0.01)+0.0861(0.04)+0.8269(0.1)$$
 
 $$E(M_{walk}) \approx  8.70\%$$
 
-with a stationary distribution, we can find the expected number of encounters per tile.
+
+so at night with $\alpha = 2.5$ we get $m = (0.025,\ 0.1,\ 0.25)$.
+
+|                        | Green  | Yellow | Red    | Battle rate $E(M)$ |
+|:---------------------- |:------ |:------ |:------ |:------------------ |
+| Day ($\alpha = 1$)     | 0.0870 | 0.0861 | 0.8269 | 8.70%              |
+| Night ($\alpha = 2.5$) | 0.1823 | 0.1778 | 0.6400 | 18.23%             |
+
+**notice that $\pi_G = E(M)$**
+
+because every battle resets to **Green**, the stationary probability of $\pi_G$ equals the long-run tick encounter rate.
+
+---
+
+With a stationary distribution, we can find the **expected number of encounters per tile.**
 
 As we know $E(M) = \text{encounter / second}$ let's call it  $E(M)_{tick}$
 
@@ -652,8 +667,9 @@ $$E(M_{run})_{tile} \approx \frac{14.85}{2}\% \approx 7.43\%$$
 | $E(M_{walk})$ | $8.70\%$  | $8.70\%$ |
 | $E(M_{run})$  | $14.85\%$ | $7.43\%$ |
 
-**How come $`E(M_{\text{run}})_{\text{tile}} < E(M_{\text{walk}})_{\text{tile}}`$ ??**
+**How come** 
 
+$`E(M_{\text{run}})_{\text{tile}} \lt E(M_{\text{walk}})_{\text{tile}}`$
 
 ### Limitation
 
